@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🧩 TaskFlow - Task Manager</h1>
+
+    <section id="register-section">
+      <h2>Register User</h2>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="registerUser()">Register</button>
+    </section>
+
+    <section id="task-section">
+      <h2>Create Task</h2>
+      <input type="text" id="task-title" placeholder="Task Title">
+      <textarea id="task-desc" placeholder="Task Description"></textarea>
+      <button onclick="createTask()">Add Task</button>
+    </section>
+
+    <section id="task-list">
+      <h2>All Tasks</h2>
+      <div id="tasks"></div>
+      <button onclick="fetchTasks()">Refresh Tasks</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
