@@ -1,4 +1,4 @@
-const BASE_URL = "http://127.0.0.1:8000";
+const BASE_URL = "https://taskflow-api-xnk5.onrender.com";
 
 async function registerUser() {
   const username = document.getElementById("username").value;

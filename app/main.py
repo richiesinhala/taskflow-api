@@ -9,10 +9,18 @@ Base.metadata.create_all(bind=engine)
 # ✅ Initialize FastAPI app
 app = FastAPI(title="TaskFlow API", version="1.0.0")
 
-# ✅ Enable CORS for frontend access (HTML, React, etc.)
+# ✅ CORS configuration
+# Add all frontends that will call this API
+origins = [
+    "http://127.0.0.1:5500",                # local static server
+    "http://localhost:5500",                # local static server (alt)
+    "https://taskflow-api-xnk5.onrender.com",  # (optional) self-origin
+    "https://<your-netlify-site>.netlify.app",  
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # or specify ["http://127.0.0.1:5500"] if using Live Server
+    allow_origins=origins,      # use ["*"] only for debugging
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
