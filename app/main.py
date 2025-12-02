@@ -20,7 +20,7 @@ origins = [
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,      # use ["*"] only for debugging
+    allow_origins=["*"],      # 👈 allow everything for now
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
