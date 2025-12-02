@@ -15,7 +15,7 @@ origins = [
     "http://127.0.0.1:5500",                # local static server
     "http://localhost:5500",                # local static server (alt)
     "https://taskflow-api-xnk5.onrender.com",  # (optional) self-origin
-    "https://<your-netlify-site>.netlify.app",  
+    "taskflow-api-richard.netlify.app",  
 ]
 
 app.add_middleware(
